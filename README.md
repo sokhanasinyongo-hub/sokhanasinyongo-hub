@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there I'm Sokhana Sinyongo 👋
+Junior Software Developer from East London | University of Johannesburg Certificate in Software Development (NOV 2026)
 
-<!--
-**sokhanasinyongo-hub/sokhanasinyongo-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**About me:**
+- 🌱Currently learning Python' Data Structures & Software Principles
+- 💻Building:Learners Licence Quiz App (Python)
+-🎯Goal: Junior Developer / Python Internship
+-📍East London, South Africa | Open to remote
 
-Here are some ideas to get you started:
+**Tech Stack:**
+'Python' 'Github' 'Git' 'VS Code'
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+***📫How to reach me***
+- Email: sokhanasinyongo@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sokhana-sinyomgo-22388942b
+- 💬 Ask me about ...anything
